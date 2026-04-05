@@ -1,0 +1,6 @@
+Reporte del día 2026-04-03
+Generado al cerrar la aplicación: 2026-04-03 12:13:29
+
+Resumen - listado PDF -> /cartas:
+  Impresiones registradas con listado PDF activo (ShellExecute): 0
+
